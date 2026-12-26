@@ -29,7 +29,7 @@
   <a href="https://www.patreon.com/c/EstebanPdN"><img src="docs/images/patreon.svg" alt="Support EstebanPdN on Patreon" width="216" height="46"></a>
 </p>
 
-This is my native New Nintendo 3DS port of the GameCube version of *Worms 3D*. I started by recovering the GameCube code in [my Worms 3D decompilation project](https://github.com/EstebanPdN/worms-3d-decomp). The current public beta is [beta-02](https://github.com/EstebanPdN/worms-3ds/releases/tag/beta-02).
+I built this port for New Nintendo 3DS from the GameCube code I recovered in [my Worms 3D decompilation project](https://github.com/EstebanPdN/worms-3d-decomp).
 
 This project was developed with the help of [OpenAI Codex](https://openai.com/codex/) and [Claude Code](https://claude.com/product/claude-code). Learn more about the development process [here](AI_DEVELOPMENT.md).
 
@@ -38,7 +38,7 @@ This project was developed with the help of [OpenAI Codex](https://openai.com/co
 <table>
   <tr>
     <td width="50%" valign="top"><strong>Start a quick match</strong><br>Take your team into a 3D battlefield on the upper screen.</td>
-    <td width="50%" valign="top"><strong>Keep the radar close</strong><br>Check team health beside the radar. Each team fills one of four fixed-size slots, with a shadow in each empty slot.</td>
+    <td width="50%" valign="top"><strong>Keep the radar close</strong><br>Track up to four teams’ health beside the radar on the touch screen.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><strong>Pick your weapon</strong><br>Open the lower-screen inventory to see what's available for the current turn.</td>
@@ -63,11 +63,14 @@ This project was developed with the help of [OpenAI Codex](https://openai.com/co
 
 ### CIA / FBI
 
+> [!CAUTION]
+> [A player reported that the CIA conflicts with Crispy Strife](https://github.com/EstebanPdN/worms-3ds/issues/3). If you have Crispy Strife installed, use the 3DSX below. Cancel the installation if FBI asks to replace another game.
+
 Install the CIA from your SD card with FBI, or use **Remote Install → Scan QR Code** with the QR on the [beta-02 release page](https://github.com/EstebanPdN/worms-3ds/releases/tag/beta-02).
 
 ### Homebrew Launcher / 3DSX
 
-Put `Worms-3D-beta-02.3dsx` in `sdmc:/3ds/worms3ds/` alongside `assets.worms`, then launch it from the Homebrew Launcher.
+Put [`Worms-3D-beta-02.3dsx`](https://github.com/EstebanPdN/worms-3ds/releases/download/beta-02/Worms-3D-beta-02.3dsx) alongside `assets.worms` in `sdmc:/3ds/worms3ds/`. Open Worms 3DS in the Homebrew Launcher.
 
 ### Optional mods
 
