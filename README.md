@@ -1,10 +1,10 @@
 <h1 align="center">Worms 3DS</h1>
 
 <p align="center">
-  <a href="https://github.com/EstebanPdN/worms-3ds/releases"><img src="https://img.shields.io/github/v/release/EstebanPdN/worms-3ds?include_prereleases&amp;sort=date&amp;display_name=tag&amp;label=release&amp;color=207451" alt="Newest release including prereleases" height="22"></a>
+  <a href="https://github.com/EstebanPdN/worms-3ds/releases"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Festebanpdn.github.io%2Fdata%2Fport-downloads.json&amp;query=%24.worms.versions%5B0%5D.tag&amp;label=release&amp;color=207451&amp;cacheSeconds=3600" alt="Latest release including prereleases" height="22"></a>
   <a href="#requirements"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Festebanpdn.github.io%2Fforge-store.html&amp;query=%28%2F%2F%2A%5B%40data-store-repo%3D%27EstebanPdN%2Fworms-3ds%27%5D%2F%2F%2A%5B%40class%3D%27store-chip+is-console%27%5D%29%5B1%5D&amp;label=platform&amp;color=466982" alt="3DS compatibility in the Forge catalog" height="22"></a>
   <a href="https://github.com/EstebanPdN/worms-3ds/releases"><img src="https://img.shields.io/github/downloads/EstebanPdN/worms-3ds/total?label=downloads&amp;color=29698A" alt="Downloads of all GitHub release assets, including checksums and QR codes" height="22"></a>
-  <a href="https://github.com/EstebanPdN/worms-3ds/issues"><img src="https://img.shields.io/github/issues/EstebanPdN/worms-3ds?color=7559A2&amp;label=issues" alt="Open issues" height="22"></a>
+  <a href="https://github.com/EstebanPdN/worms-3ds/issues"><img src="https://img.shields.io/github/issues/EstebanPdN/worms-3ds?label=issues&amp;color=7559A2" alt="Open issues" height="22"></a>
   <a href="https://github.com/EstebanPdN/worms-3ds"><img src="https://img.shields.io/github/stars/EstebanPdN/worms-3ds?style=flat&amp;color=a56c19&amp;label=stars" alt="GitHub stars" height="22"></a>
 </p>
 
@@ -13,18 +13,17 @@
 </p>
 
 <p align="center">
-  <strong>Take your squad into battle.</strong><br>
-  Worms 3D, adapted for two screens on New Nintendo 3DS.
+  <strong>A native port of <em>Worms 3D</em> for the New Nintendo 3DS family.</strong>
 </p>
 
 <p align="center">
   <a href="#download-and-installation">Download</a> ·
+  <a href="#project-status">Status</a> ·
   <a href="#features">Features</a> ·
-  <a href="https://estebanpdn.github.io/worms-3d.html">Project page</a> ·
-  <a href="#screenshots">Screenshots</a> ·
-  <a href="#documentation">Documentation</a> ·
-  <a href="https://github.com/EstebanPdN/worms-3ds/releases">Changelog</a> ·
-  <a href="#community-and-bug-reports">Community</a>
+  <a href="#game-data">Game data</a> ·
+  <a href="#building">Build guide</a> ·
+  <a href="#credits">Credits</a> ·
+  <a href="#community-and-bug-reports">Bug reports</a>
 </p>
 
 <p align="center">
@@ -34,44 +33,46 @@
   <a href="https://www.patreon.com/c/EstebanPdN"><img src="docs/images/patreon.svg" alt="Support on Patreon" width="216" height="46"></a>
 </p>
 
-I built this port for New Nintendo 3DS from the GameCube code I recovered in [my Worms 3D decompilation project](https://github.com/EstebanPdN/worms-3d-decomp).
+<p align="center">This project was developed with the help of <a href="https://openai.com/codex/">OpenAI Codex</a> and <a href="https://claude.com/product/claude-code">Claude Code</a>.</p>
 
-This project was developed with the help of [OpenAI Codex](https://openai.com/codex/) and [Claude Code](https://claude.com/product/claude-code). Learn more about the development process [here](AI_DEVELOPMENT.md).
+## Project status
+
+**Public beta for New 3DS, New 3DS XL and New 2DS XL.** You need the European GameCube disc. Check the [CIA warning](#cia--fbi) before installing.
 
 ## Features
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><strong>Start a quick match</strong><br>Take your team into a 3D battlefield on the upper screen.</td>
-    <td width="50%" valign="top"><strong>Keep the radar close</strong><br>Track up to four teams’ health beside the radar on the touch screen.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><strong>Pick your weapon</strong><br>Open the lower-screen inventory to see what's available for the current turn.</td>
-    <td width="50%" valign="top"><strong>Bring your own mods</strong><br>Load compatible local <code>.worms</code> packs from the SD card.</td>
-  </tr>
-</table>
+Start a quick match on the upper screen. The touch screen shows the radar and health bars for up to four teams.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/EstebanPdN/estebanpdn.github.io/8a0bf8b0bfa7a591c1e2abbf6f262931583fd488/public/assets/captures/worms-3d/tower.webp" alt="A Worms 3DS match on the tower map" width="720">
+</p>
+
+Open the inventory to pick a weapon and check the remaining turn time. You can load local `.worms` packs from the SD card.
+
+<a id="screenshots"></a>
+
+<p align="center">
+  <img src="docs/images/weapons.webp" width="300" alt="A worm aiming a bazooka above the weapons inventory">
+  <img src="docs/images/island.webp" width="300" alt="An overhead view of the island above the match radar and team HUD">
+</p>
+
+[View the startup logos, title screen, main menu and two-team HUD in beta-02](docs/images/beta-02-screens.png).
+
+<a id="installation"></a>
+<a id="releases"></a>
 
 ## Download and installation
 
-[Beta-02](https://github.com/EstebanPdN/worms-3ds/releases/tag/beta-02). The release includes the CIA, Homebrew Launcher build, FBI QR code and SHA-256 checksums.
-
-### Requirements
+<a id="requirements"></a>
 
 - **New Nintendo 3DS, New Nintendo 3DS XL, or New Nintendo 2DS XL**.
 - Your own European/PAL *Worms 3D* GameCube disc (`GWMP8P`, revision 0).
 - Allow 1 GiB of free space on the SD card for `assets.worms`.
 
-### Prepare the game data
-
-1. Open [Forge 3DS Converter](https://github.com/EstebanPdN/forge-3ds-converter/releases/latest), select **Worms 3D**, and choose the ISO or RVZ from your own disc.
-2. When the converter reports **Game data verified**, copy `assets.worms` to `sdmc:/3ds/worms3ds/assets.worms`.
-
-### CIA / FBI
+<a id="cia--fbi"></a>
 
 > [!CAUTION]
 > [A player reported that the CIA conflicts with Crispy Strife](https://github.com/EstebanPdN/worms-3ds/issues/3). If you have Crispy Strife installed, use the 3DSX below. Cancel the installation if FBI asks to replace another game.
-
-Install the CIA from your SD card with FBI, or use **Remote Install → Scan QR Code** with the QR on the [beta-02 release page](https://github.com/EstebanPdN/worms-3ds/releases/tag/beta-02).
 
 <p align="center">
   <a href="https://github.com/EstebanPdN/worms-3ds/releases/tag/beta-02"><strong>beta-02</strong></a> · <a href="https://github.com/EstebanPdN/worms-3ds/releases">All releases</a>
@@ -82,39 +83,43 @@ Install the CIA from your SD card with FBI, or use **Remote Install → Scan QR 
   <a href="https://github.com/EstebanPdN/worms-3ds/releases/download/beta-02/Worms-3D-beta-02.3dsx"><img src="docs/images/download-3dsx.svg" alt="Homebrew 3DSX (beta-02)" width="210" height="46"></a>
 </p>
 
-### Homebrew Launcher / 3DSX
+<a id="game-data"></a>
 
-Put [`Worms-3D-beta-02.3dsx`](https://github.com/EstebanPdN/worms-3ds/releases/download/beta-02/Worms-3D-beta-02.3dsx) alongside `assets.worms` in `sdmc:/3ds/worms3ds/`. Open Worms 3DS in the Homebrew Launcher.
+1. Open [Forge 3DS Converter](https://github.com/EstebanPdN/forge-3ds-converter/releases/latest), select **Worms 3D**, and choose the ISO or RVZ from your own disc.
+2. When the converter reports **Game data verified**, copy `assets.worms` to `sdmc:/3ds/worms3ds/assets.worms`.
 
-### Optional mods
+Install the CIA from your SD card with FBI, or use **Remote Install → Scan QR Code** with the QR on the [beta-02 release page](https://github.com/EstebanPdN/worms-3ds/releases/tag/beta-02).
+
+For Homebrew Launcher, put [`Worms-3D-beta-02.3dsx`](https://github.com/EstebanPdN/worms-3ds/releases/download/beta-02/Worms-3D-beta-02.3dsx) alongside `assets.worms` in `sdmc:/3ds/worms3ds/`. Launch Worms 3DS from there.
 
 Put compatible `.worms` mod packs in `sdmc:/3ds/worms3ds/mods/`.
 
-## Screenshots
+[Project page](https://estebanpdn.github.io/worms-3d.html) · [Installation guide](https://estebanpdn.github.io/worms-3d.html#install) · [Beta-02 changelog](https://github.com/EstebanPdN/worms-3ds/releases/tag/beta-02)
 
-<p align="center">
-  <img src="docs/images/weapons.webp" width="300" alt="A worm aiming a bazooka above the weapons inventory">
-  <img src="docs/images/island.webp" width="300" alt="An overhead view of the island above the match radar and team HUD">
-</p>
+## Powered by CitroGX
 
-[View the startup logos, title screen, main menu and two-team HUD in beta-02](docs/images/beta-02-screens.png).
+The 3DS development build uses [CitroGX](https://github.com/EstebanPdN/CitroGX) for 3D models and materials, including the wardrobe preview. These changes are separate from beta-02. [Rendering notes](https://github.com/EstebanPdN/CitroGX/pull/9)
 
-## Documentation
+## Building
 
-- [Installation guide](https://estebanpdn.github.io/worms-3d.html#install)
-- [Beta-02 changelog](https://github.com/EstebanPdN/worms-3ds/releases/tag/beta-02)
-- [AI development notes](AI_DEVELOPMENT.md)
+This repository contains the beta downloads and guides. The [decompilation project](https://github.com/EstebanPdN/worms-3d-decomp) contains the recovered GameCube code and [Mac build instructions](https://github.com/EstebanPdN/worms-3d-decomp#building). It does not build the 3DS beta.
+
+[How I developed this project](AI_DEVELOPMENT.md)
+
+## License
+
+*Worms 3D* and its artwork belong to Team17 and their respective rights holders. Nintendo 3DS is a trademark of Nintendo. The downloads exclude the original game data.
+
+## Credits
+
+- Team17 — the original *Worms 3D*.
+- EstebanPdN — [GameCube code recovery](https://github.com/EstebanPdN/worms-3d-decomp) and the 3DS port.
+- [New Nintendo 3DS wordmark reference](https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_logo.svg)
+
+<a id="bug-reports"></a>
 
 ## Community and bug reports
 
 [Join the project Discord](https://estebanpdn.github.io/discord) for updates, testing and suggestions. [Open an issue](https://github.com/EstebanPdN/worms-3ds/issues) with your console model, launcher, build number, map, game mode and the steps to reproduce the issue. For conversion problems, include the disc ID and the converter's error message.
 
 With **Developer → Debug buttons** enabled, press and release **SELECT** to save a diagnostic report under `sdmc:/3ds/worms3ds/dumps/`. Keep game files, saves and dumps out of public issues.
-
-## Use of AI
-
-Everyone has explicit permission to let AI tools and agents access, clone and index this repository. You may provide EstebanPdN’s original code and documentation in this repository to any AI system for context, training or fine-tuning. You may also use AI to adapt and reuse those contributions in new projects, including commercial ones, without asking for further permission. Follow the licenses that apply to the code you use and keep all required notices. This permission excludes game data, game images and other third-party materials.
-
-## Credits
-
-*Worms 3D* and its artwork belong to Team17 and their respective rights holders. Nintendo 3DS is a trademark of Nintendo. I distribute the port builds separately from the original game data. [New Nintendo 3DS wordmark reference](https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS_logo.svg)
